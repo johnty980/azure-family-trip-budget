@@ -66,4 +66,10 @@ Open http://127.0.0.1:8080 and select **Open local demo**. Stop with Ctrl+C. The
 ## Evidence status
 
 Source prepared and local checks recorded in [preparation-checks.md](docs/preparation-checks.md). Azure resource state, sign-in, persistence and regional availability must be checked tonight. Do not claim the app has been deployed or tested in Azure until the hosted checklist passes.
+## Project screenshots
 
+### Saved budget and expense totals
+![Saved budget dashboard](docs/screenshots/32-app-cents-totals-expense-saved.webp)
+
+### Conflicting update protection
+![Conflicting save message](docs/screenshots/34-app-concurrent-save-conflict-message.webp)

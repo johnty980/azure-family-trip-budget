@@ -1,5 +1,7 @@
 # Family Trip Budget on Azure
 
+![Family Trip Budget on Azure](./Azure_Family_Trip_Budget_Preview.png)
+
 ![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Serverless ](https://img.shields.io/badge/Serverless-5C2D91) ![ Cosmos DB ](https://img.shields.io/badge/Cosmos%20DB-0078D4) ![ JavaScript ](https://img.shields.io/badge/JavaScript-B58B00)
 
 ## Related Azure projects

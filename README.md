@@ -1,4 +1,14 @@
-# Family Trip Budget App
+# Family Trip Budget on Azure
+
+![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Serverless ](https://img.shields.io/badge/Serverless-5C2D91) ![ Cosmos DB ](https://img.shields.io/badge/Cosmos%20DB-0078D4) ![ JavaScript ](https://img.shields.io/badge/JavaScript-B58B00)
+
+## Related Azure projects
+
+- [Sydney and Victoria Azure Infrastructure Lab](https://github.com/johnty980/azure-sydney-victoria-branch-lab)
+- [Azure Container Apps Deployment and Rollback Lab](https://github.com/johnty980/azure-container-apps-lab)
+
+## Project Overview
+
 
 I built and deployed this Azure portfolio app to plan one family holiday budget in AUD. The app supports Microsoft sign-in, dated expenses, category totals and saved budget data in Cosmos DB. I tested decimal calculations and conflicting updates, and recorded the results below.
 
